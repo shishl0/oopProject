@@ -1,0 +1,109 @@
+[2026-05-06 00:27:28] [INFO ] === University Management System starting ===
+[2026-05-06 00:27:28] [INFO ] UserRepository.load: no file at 'data/users.dat' — starting fresh
+[2026-05-06 00:27:28] [INFO ] Database initialised — data dir: data/
+[2026-05-06 00:27:28] [INFO ] Seed: empty database detected — creating demo data...
+[2026-05-06 00:27:28] [INFO ] UserRepository.save: 26AD000001 [Admin]
+[2026-05-06 00:27:28] [INFO ] UserRepository.save: 26MN000001 [Manager]
+[2026-05-06 00:27:28] [INFO ] UserRepository.save: 26ST000001 [Student]
+[2026-05-06 00:27:28] [INFO ] UserRepository.save: 26TE000001 [Teacher]
+[2026-05-06 00:27:28] [INFO ] UserRepository.persist: 4 records → data/users.dat
+[2026-05-06 00:27:28] [INFO ] Database.commit: all changes flushed to disk.
+[2026-05-06 00:27:28] [INFO ] Seed: created admin, manager, student, teacher, courses CS101/CS201.
+[2026-05-06 00:33:49] [INFO ] === University Management System starting ===
+[2026-05-06 00:33:49] [INFO ] UserRepository.load: 4 records from data/users.dat
+[2026-05-06 00:33:49] [INFO ] Database: loaded 2 courses
+[2026-05-06 00:33:49] [INFO ] Database: loaded 0 complaints
+[2026-05-06 00:33:49] [INFO ] Database initialised — data dir: data/
+[2026-05-06 00:33:49] [INFO ] Seed: existing data found — skipping seed.
+[2026-05-06 00:35:51] [INFO ] UserRepository.save: 26AD000001 [Admin]
+[2026-05-06 00:35:51] [INFO ] Login: 26AD000001 [Admin]
+[2026-05-06 00:35:51] [INFO ] Journal: subscribed Admin
+[2026-05-06 00:36:43] [INFO ] UserRepository.save: 26MN000001 [Manager]
+[2026-05-06 00:36:43] [INFO ] UserRepository.persist: 4 records → data/users.dat
+[2026-05-06 00:36:43] [INFO ] Database.commit: all changes flushed to disk.
+[2026-05-06 00:36:43] [INFO ] [Admin] 26AD000001 reset password for 26MN000001
+[2026-05-06 00:37:25] [INFO ] UserRepository.save: 26ST000001 [Student]
+[2026-05-06 00:37:25] [INFO ] UserRepository.persist: 4 records → data/users.dat
+[2026-05-06 00:37:25] [INFO ] Database.commit: all changes flushed to disk.
+[2026-05-06 00:37:25] [INFO ] [Admin] 26AD000001 reset password for 26ST000001
+[2026-05-06 00:37:40] [INFO ] UserRepository.save: 26TE000001 [Teacher]
+[2026-05-06 00:37:40] [INFO ] UserRepository.persist: 4 records → data/users.dat
+[2026-05-06 00:37:40] [INFO ] Database.commit: all changes flushed to disk.
+[2026-05-06 00:37:40] [INFO ] [Admin] 26AD000001 reset password for 26TE000001
+[2026-05-06 00:39:03] [INFO ] Journal notification: 📢 [ADMIN System Admin]: Hello there! Happy 6th May everyone!
+[2026-05-06 00:39:03] [INFO ] [Admin] 26AD000001 published announcement
+[2026-05-06 00:39:54] [INFO ] UserRepository.save: 26MN000001 [Manager]
+[2026-05-06 00:39:54] [INFO ] Login: 26MN000001 [Manager]
+[2026-05-06 00:39:54] [INFO ] Journal: subscribed Manager
+[2026-05-06 00:49:11] [INFO ] === University Management System starting ===
+[2026-05-06 00:49:11] [INFO ] UserRepository.load: 4 records from data/users.dat
+[2026-05-06 00:49:11] [INFO ] Database: loaded 2 courses
+[2026-05-06 00:49:11] [INFO ] Database: loaded 0 complaints
+[2026-05-06 00:49:11] [INFO ] Database initialised — data dir: data/
+[2026-05-06 00:49:11] [INFO ] Seed: existing data found — skipping seed.
+[2026-05-06 00:53:34] [INFO ] === University Management System starting ===
+[2026-05-06 00:53:34] [INFO ] UserRepository.load: 4 records from data/users.dat
+[2026-05-06 00:53:34] [INFO ] Database: loaded 2 courses
+[2026-05-06 00:53:34] [INFO ] Database: loaded 0 complaints
+[2026-05-06 00:53:34] [INFO ] Database initialised — data dir: data/
+[2026-05-06 00:53:34] [INFO ] Seed: existing data found — skipping seed.
+[2026-05-06 00:53:50] [INFO ] UserRepository.save: 26AD000001 [Admin]
+[2026-05-06 00:53:50] [INFO ] Login: 26AD000001 [Admin]
+[2026-05-06 00:53:50] [INFO ] Journal: subscribed Admin
+[2026-05-06 00:54:11] [INFO ] UserRepository.save: 26ST000001 [Student]
+[2026-05-06 00:54:11] [INFO ] Login: 26ST000001 [Student]
+[2026-05-06 00:54:11] [INFO ] Journal: subscribed Student
+[2026-05-06 00:54:28] [INFO ] UserRepository.save: 26ST000001 [Student]
+[2026-05-06 00:54:28] [INFO ] UserRepository.persist: 4 records → data/users.dat
+[2026-05-06 00:54:28] [INFO ] Database.commit: all changes flushed to disk.
+[2026-05-06 00:54:28] [INFO ] Aibek Akhmetov enrolled in [CS101] Intro to Programming
+[2026-05-06 00:54:28] [INFO ] Journal notification: 📚 Aibek Akhmetov enrolled in [CS101] Intro to Programming
+[2026-05-06 00:54:43] [INFO ] UserRepository.save: 26ST000001 [Student]
+[2026-05-06 00:54:43] [INFO ] UserRepository.persist: 4 records → data/users.dat
+[2026-05-06 00:54:43] [INFO ] Database.commit: all changes flushed to disk.
+[2026-05-06 00:54:43] [INFO ] Student 26ST000001 dropped course CS101
+[2026-05-06 00:55:24] [INFO ] UserRepository.save: 26ST000001 [Student]
+[2026-05-06 00:55:24] [INFO ] Login: 26ST000001 [Student]
+[2026-05-06 00:55:24] [INFO ] Journal: subscribed Student
+[2026-05-06 00:55:39] [INFO ] UserRepository.save: 26ST000001 [Student]
+[2026-05-06 00:55:39] [INFO ] UserRepository.persist: 4 records → data/users.dat
+[2026-05-06 00:55:39] [INFO ] Database.commit: all changes flushed to disk.
+[2026-05-06 00:55:39] [INFO ] Aibek Akhmetov enrolled in [CS101] Intro to Programming
+[2026-05-06 00:55:39] [INFO ] Journal notification: 📚 Aibek Akhmetov enrolled in [CS101] Intro to Programming
+[2026-05-06 00:55:43] [INFO ] UserRepository.save: 26ST000001 [Student]
+[2026-05-06 00:55:43] [INFO ] UserRepository.persist: 4 records → data/users.dat
+[2026-05-06 00:55:43] [INFO ] Database.commit: all changes flushed to disk.
+[2026-05-06 00:55:43] [INFO ] Aibek Akhmetov enrolled in [CS201] Data Structures
+[2026-05-06 00:55:43] [INFO ] Journal notification: 📚 Aibek Akhmetov enrolled in [CS201] Data Structures
+[2026-05-06 00:56:14] [INFO ] UserRepository.save: 26TE000001 [Teacher]
+[2026-05-06 00:56:14] [INFO ] Login: 26TE000001 [Teacher]
+[2026-05-06 00:56:14] [INFO ] Journal: subscribed Teacher
+[2026-05-06 00:56:55] [INFO ] UserRepository.save: 26ST000001 [Student]
+[2026-05-06 00:56:55] [INFO ] UserRepository.persist: 4 records → data/users.dat
+[2026-05-06 00:56:55] [INFO ] Database.commit: all changes flushed to disk.
+[2026-05-06 00:56:55] [INFO ] Grade for Aibek Akhmetov in [CS101]: B+ (82.0)
+[2026-05-06 00:56:55] [INFO ] Journal notification: 📝 Grade for Aibek Akhmetov in [CS101]: B+ (82.0)
+[2026-05-06 00:57:41] [INFO ] UserRepository.save: 26MN000001 [Manager]
+[2026-05-06 00:57:41] [INFO ] Login: 26MN000001 [Manager]
+[2026-05-06 00:57:41] [INFO ] Journal: subscribed Manager
+[2026-05-06 00:59:31] [INFO ] UserRepository.persist: 4 records → data/users.dat
+[2026-05-06 00:59:31] [INFO ] Database.commit: all changes flushed to disk.
+[2026-05-06 00:59:31] [INFO ] [Manager] 26MN000001 created course CS301
+[2026-05-06 00:59:31] [INFO ] Journal notification: 📋 New course: [CS301] Cybersecurity (5 cr)
+[2026-05-06 01:46:17] [INFO ] === University Management System starting ===
+[2026-05-06 01:46:17] [INFO ] UserRepository.load: 4 records from data/users.dat
+[2026-05-06 01:46:17] [INFO ] Database: loaded 3 courses
+[2026-05-06 01:46:17] [INFO ] Database: loaded 0 complaints
+[2026-05-06 01:46:17] [INFO ] Database initialised — data dir: data/
+[2026-05-06 01:46:17] [INFO ] Seed: existing data found — skipping seed.
+[2026-05-06 01:46:28] [INFO ] UserRepository.save: 26MN000001 [Manager]
+[2026-05-06 01:46:28] [INFO ] Login: 26MN000001 [Manager]
+[2026-05-06 01:46:28] [INFO ] Journal: subscribed Manager
+[2026-05-06 01:47:15] [INFO ] UserRepository.save: 26TE000001 [Teacher]
+[2026-05-06 01:47:15] [INFO ] Login: 26TE000001 [Teacher]
+[2026-05-06 01:47:15] [INFO ] Journal: subscribed Teacher
+[2026-05-06 01:47:39] [INFO ] UserRepository.save: 26ST000001 [Student]
+[2026-05-06 01:47:39] [INFO ] UserRepository.persist: 4 records → data/users.dat
+[2026-05-06 01:47:39] [INFO ] Database.commit: all changes flushed to disk.
+[2026-05-06 01:47:39] [INFO ] Grade for Aibek Akhmetov in [CS101]: A- (86.0)
+[2026-05-06 01:47:39] [INFO ] Journal notification: 📝 Grade for Aibek Akhmetov in [CS101]: A- (86.0)
